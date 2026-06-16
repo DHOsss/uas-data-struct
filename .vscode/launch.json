@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "request": "launch",
+            "name": "Run GrafStasiunKereta",
+            "mainClass": "Main",
+            "sourcePaths": ["${workspaceFolder}/src"],
+            "classPaths": ["${workspaceFolder}/src"],
+            "console": "integratedTerminal"
+        }
+    ]
+}
